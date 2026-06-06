@@ -1,135 +1,138 @@
-# PRD - 농구 작전판
+# PRD - Smart Coaching Board
 
-## 1. 프로젝트 개요
+## 1. Project Overview
 
-### 프로젝트명
+### Project Name
 
-농구 작전판
+Smart Coaching Board
 
-### 한 줄 설명
+### One-line Summary
 
-전문 지식이 없어도 농구 플레이를 쉽게 그릴 수 있고, 경기 상황에 맞는 전술을 비교 추천해주는 스마트 작전판
+A smart coaching board that allows users to easily draw basketball plays without expert knowledge and compare recommended tactics for the current game situation.
 
-### 목표
+### Goals
 
-플레이를 빠르게 만들 수 있음
-상황에 맞는 플레이를 더 쉽게 찾을 수 있음
-전술을 저장하고 다시 활용할 수 있음
-
----
-
-## 2. 대상 사용자
-
-### 주요 사용자
-
-경험이 부족한 농구 감독, 동호회 코치, 팀 전술을 정리하고 싶은 사용자
-
-### 사용자 특징
-
-급하고 중요한 상황에서 즉시 전술을 떠올리기 어렵고, 복잡한 작전 표기를 직관적으로 이해하기 어려움
+- Enable fast play creation
+- Make it easier to find the right play for the current situation
+- Allow tactics to be saved and reused
 
 ---
 
-## 3. 해결하려는 문제
+## 2. Target Users
 
-현재 문제점
+### Primary Users
 
-- 복잡한 기호만으로는 플레이의 흐름을 직관적으로 전달하기 어려움
-- 경기 흐름에 맞는 플레이를 빠르게 떠올리기 어려움
-- 기존 전술을 저장하거나 재사용하기 불편함
+- Basketball coaches with limited experience
+- Recreational team coaches
+- Users who want to organize team tactics
 
----
+### User Characteristics
 
-## 4. MVP 기능
-
-### 기능 1
-
-이름:
-플레이 직접 그리기
-
-설명:
-사용자는 코트 위에 선수와 움직임, 패스, 스크린 등의 요소를 배치해 플레이를 직접 만들 수 있음
-
-성공 조건:
-
-- [ ] 선수와 움직임 요소를 코트 위에 배치할 수 있음
-- [ ] 만들어진 플레이를 화면에서 직관적으로 확인할 수 있음
-
-### 기능 2
-
-이름:
-상황 입력 후 플레이 추천
-
-설명:
-사용자는 점수 차, 남은 시간, 공격/수비 상황을 입력하고 그 조건에 맞는 플레이 후보를 추천받을 수 있음
-
-성공 조건:
-
-- [ ] 상황 입력값에 따라 추천 플레이 후보가 표시됨
-- [ ] 추천 결과를 여러 개 비교해서 볼 수 있음
-
-### 기능 3
-
-이름:
-플레이 저장/불러오기
-
-설명:
-사용자는 만든 플레이를 저장하고, 필요할 때 다시 불러와 수정하거나 재사용할 수 있음
-
-성공 조건:
-
-- [ ] 플레이를 저장할 수 있음
-- [ ] 저장한 플레이를 다시 불러올 수 있음
+- They struggle to recall tactics immediately in urgent game situations
+- They have difficulty intuitively understanding complex play notation
 
 ---
 
-## 5. 화면 구성
+## 3. Problem Statement
 
-### 홈 화면
+Current problems:
+
+- Complex symbols alone make it hard to convey play flow clearly
+- It is difficult to quickly recall a play that fits the flow of the game
+- Saving or reusing existing tactics is inconvenient
+
+---
+
+## 4. MVP Features
+
+### Feature 1
+
+Name:
+Draw plays directly
+
+Description:
+Users can create a play by placing players, movements, passes, and screens on the court.
+
+Success criteria:
+
+- [ ] Users can place players and movement elements on the court
+- [ ] The created play can be viewed intuitively on the screen
+
+### Feature 2
+
+Name:
+Recommend plays from game situation
+
+Description:
+Users can enter score difference, remaining time, and offense/defense status, then receive play recommendations that match those conditions.
+
+Success criteria:
+
+- [ ] Recommended plays are displayed based on input conditions
+- [ ] Multiple recommendation results can be compared
+
+### Feature 3
+
+Name:
+Save/load plays
+
+Description:
+Users can save created plays and later load them again for editing or reuse.
+
+Success criteria:
+
+- [ ] Plays can be saved
+- [ ] Saved plays can be loaded again
+
+---
+
+## 5. Screen Layout
+
+### Home Screen
 
 https://app.thehoopsgeek.com/playcreator
 
-목적:
-플레이를 직접 만드는 메인 편집 화면
+Purpose:
+The main editor screen for creating plays directly.
 
-구성 요소:
+Components:
 
-- 포지션에 맞게 숫자로 표시된 우리 팀 선수
-- 드리블, 슛, 패스, 컷, 핸드오프, 스크린 등을 나타내는 기호
-- X로 표시되는 상대 팀 선수
-- 코트 위에서 직접 드래그할 수 있는 전술 요소
+- Team players shown as numbers according to position
+- Symbols representing dribble, shot, pass, cut, handoff, screen, etc.
+- Opponent players shown as X marks
+- Tactical elements that can be dragged directly on the court
 
-### 전술 목록 화면
+### Tactics List Screen
 
-목적:
-저장한 플레이를 한눈에 확인하고 다시 열어보는 곳
+Purpose:
+A place to view saved plays at a glance and open them again.
 
-구성 요소:
+Components:
 
-- 저장된 전술 카드 목록
-- 전술명
-- 전술 열기 버튼
+- List of saved tactic cards
+- Tactic name
+- Button to open the tactic
 
-### 상세 화면
+### Detail Screen
 
-목적:
-상황을 입력하고 추천 플레이를 비교하는 곳
+Purpose:
+A place to enter conditions and compare recommended plays.
 
-구성 요소:
+Components:
 
-- 필요한 점수 차와 남은 시간을 입력하는 곳
-- 공격/수비 상황을 선택하는 곳
-- 추천된 플레이 후보를 여러 개 비교해서 보여주는 영역
+- Input fields for score difference and remaining time
+- Selection for offense/defense status
+- Area to compare multiple recommended play candidates
 
 ---
 
-## 6. 데이터 구조
+## 6. Data Structure
 
-### 엔티티
+### Entity
 
 #### Play
 
-필드:
+Fields:
 
 - id
 - name
@@ -140,11 +143,11 @@ https://app.thehoopsgeek.com/playcreator
 - createdAt
 - updatedAt
 
-예시:
+Example:
 
 {
   "id": 1,
-  "name": "4Q 클러치 인바운드",
+  "name": "4Q Clutch Inbound",
   "teamPlayers": [
     { "number": 1, "x": 42, "y": 78 },
     { "number": 2, "x": 35, "y": 62 }
@@ -167,56 +170,57 @@ https://app.thehoopsgeek.com/playcreator
 
 ---
 
-## 7. 기술 스택
+## 7. Tech Stack
 
 Frontend:
-[HTML]
+- HTML
 
 Backend:
-[없음]
+- None
 
 Database:
-[LocalStorage]
+- LocalStorage
 
-배포:
-[Netlify]
+Deployment:
+- Netlify
 
 ---
 
-## 8. 제외 범위 (Non Goals)
+## 8. Non-Goals
 
-이번 버전에서 구현하지 않음
+Not implemented in this version:
 
-- 로그인
-- 회원가입
-- 결제 기능
-- 관리자 페이지
+- Login
+- Sign-up
+- Payment features
+- Admin page
 
 ---
 
 ## 9. Acceptance Criteria
 
-프로젝트 완료 기준
+Project completion criteria:
 
-- [ ] 주요 기능이 모두 동작함
-- [ ] 에러 없이 실행 가능
-- [ ] 데이터 저장 가능
-- [ ] 추천 후보 2개 이상을 비교해서 볼 수 있음
-- [ ] 저장한 전술을 불러와 수정 후 재저장할 수 있음
-- [ ] README 작성 완료
+- [ ] All main features work
+- [ ] Runs without errors
+- [ ] Data can be saved
+- [ ] At least two recommended candidates can be compared
+- [ ] Saved tactics can be loaded, edited, and re-saved
+- [ ] README is completed
 
 ---
 
-## 10. AI 개발 지침
+## 10. AI Development Guidelines
 
-반드시 지킬 것
+Must follow:
 
-- 코드에 주석 추가
-- 모듈 단위 파일 분리(예: drawing.js, recommendation.js, storage.js)
-- 에러 처리 구현
+- Add comments in code
+- Separate modules by file (e.g. drawing.js, recommendation.js, storage.js)
+- Implement error handling
 
-절대 하지 말 것
+Do not:
 
-- 사용하지 않는 라이브러리 추가
-- 하드코딩된 비밀번호 사용
-- 불필요한 복잡한 구조 도입
+- Add unused libraries
+- Use hard-coded passwords
+- Introduce unnecessary complexity
+
