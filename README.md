@@ -1,13 +1,5 @@
 # Smart Coaching Board
 
-## Project Overview
-
-### Project Name
-
-Smart Coaching Board
-
-### One-line Summary
-
 A smart coaching board that allows users to easily draw basketball plays without expert knowledge and compare recommended tactics for the current game situation.
 
 ### Goals
