@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Basketball Playboard - Draw Plays</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Basketball Playboard</h1>
+    <p>Drag players around the court and click two players to draw a pass line.</p>
+  </header>
+
+  <section class="controls">
+    <button id="addPlayerBtn">Add Player</button>
+    <button id="clearLinesBtn">Clear Lines</button>
+    <span id="infoText">Click a player, then click another player to draw a pass.</span>
+  </section>
+
+  <main>
+    <div class="court-wrapper">
+      <div id="court" class="court">
+        <svg id="lineLayer" class="line-layer" aria-hidden="true"></svg>
+      </div>
+    </div>
+  </main>
+
+  <script src="drawing.js"></script>
+</body>
+</html>
